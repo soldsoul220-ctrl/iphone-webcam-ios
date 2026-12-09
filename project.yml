@@ -1,0 +1,39 @@
+name: iPhoneWebcam
+options:
+  bundleIdPrefix: com.formley
+  deploymentTarget:
+    iOS: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "2.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    ENABLE_BITCODE: NO
+targets:
+  iPhoneWebcam:
+    type: application
+    platform: iOS
+    sources:
+      - path: iPhoneWebcam
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.formley.iphonewebcam
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+    info:
+      path: Config/Info.plist
+      properties:
+        CFBundleDisplayName: iPhone Webcam
+        UILaunchScreen: {}
+        NSCameraUsageDescription: Камера iPhone используется для передачи видео на ваш компьютер.
+        NSMicrophoneUsageDescription: Микрофон не используется, но может запрашиваться системой веб-компонента.
+        ITSAppUsesNonExemptEncryption: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        CFBundleURLTypes:
+          - CFBundleURLName: com.formley.iphonewebcam
+            CFBundleURLSchemes:
+              - iphonewebcam
