@@ -28,6 +28,7 @@ targets:
         UILaunchScreen: {}
         NSCameraUsageDescription: Камера iPhone используется для передачи видео на ваш компьютер.
         NSMicrophoneUsageDescription: Микрофон не используется, но может запрашиваться системой веб-компонента.
+        NSLocalNetworkUsageDescription: Нужно, чтобы передавать видео на компьютер в вашей Wi-Fi сети.
         ITSAppUsesNonExemptEncryption: false
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
